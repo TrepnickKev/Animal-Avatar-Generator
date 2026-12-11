@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.7
+
+- Corrected the copyright holder in LICENSE to Trepnick Solutions.
+
 ## 0.2.6
 
 - Reshuffled the animal manifest order so existing seeds map to different animals; the order is now append-only.
